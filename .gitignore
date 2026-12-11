@@ -1,3 +1,7 @@
 node_modules
 .env
 *.db
+.wwebjs_auth/
+.wwebjs_cache/
+*.log
+.env.*
